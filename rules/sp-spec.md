@@ -11,7 +11,7 @@
 
 - 格式：`SP_[模組縮寫]_[標準動詞]_[功能描述]`，**全大寫**
   - 範例（AIOCR 模組）：`SP_AIOCR_GET_APP_PENDING`
-  - 範例（岡山 WMS 模組）：`SP_GS_GET_RECI_LIST`（依實際模組縮寫調整）
+  - 範例（WMS 模組）：`SP_WMS_GET_RECI_LIST`（依實際模組縮寫調整）
 - 標準動詞（限定使用）：
 
 | 動詞 | 用途 |

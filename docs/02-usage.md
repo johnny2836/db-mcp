@@ -9,9 +9,9 @@
 複製 `.env.example` 為 `.env`，填入站點資訊：
 
 ```env
-SITE1_LABEL=觀音
-SITE1_SERVER=172.20.210.6:1433
-SITE1_KEY_PREFIX=乾貨/觀音
+SITE1_LABEL=站點名稱
+SITE1_SERVER=your.sql.server.ip:1433
+SITE1_KEY_PREFIX=業務線/站點名稱
 SITE1_ACCOUNTS=帳號1:密碼1,帳號2:密碼2
 ```
 
@@ -77,8 +77,8 @@ Claude：上架設定的通路是全通路還是有指定小時達？
 需要跨 DB 確認資料，請在 SSMS 執行以下 SQL 並將結果貼回來：
 
 SELECT o.S_ord_no, c.S_car_no
-FROM pxwms_n.dbo.t_ordh o
-LEFT JOIN PxTms_N.dbo.t_carshdu c ON o.S_ord_no = c.S_ord_no
+FROM DB1.dbo.your_table o
+LEFT JOIN DB2.dbo.your_table2 c ON o.S_key = c.S_key
 WHERE o.S_ord_no = 'XXXX'
 ```
 

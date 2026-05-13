@@ -42,15 +42,15 @@ WMS / TMS 資料庫 AI 助手 — 讓 Claude Code 直接連上你的 MSSQL，用
 ## .env 格式
 
 ```env
-SITE1_LABEL=觀音
-SITE1_SERVER=172.20.210.6:1433
-SITE1_KEY_PREFIX=乾貨/觀音
+SITE1_LABEL=站點名稱
+SITE1_SERVER=your.sql.server.ip:1433
+SITE1_KEY_PREFIX=業務線/站點名稱
 SITE1_ACCOUNTS=帳號1:密碼1,帳號2:密碼2
 
-SITE2_LABEL=岡山
-SITE2_SERVER=172.20.236.6:1433
-SITE2_KEY_PREFIX=乾貨/岡山
-SITE2_ACCOUNTS=帳號1:密碼1
+# SITE2_LABEL=站點名稱2
+# SITE2_SERVER=your.sql.server2.ip:1433
+# SITE2_KEY_PREFIX=業務線/站點名稱2
+# SITE2_ACCOUNTS=帳號1:密碼1
 ```
 
 多個帳號用逗號分隔，MCP 對每組帳號各自查 `sys.databases`，自動配對。
