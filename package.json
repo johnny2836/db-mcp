@@ -1,0 +1,16 @@
+{
+  "name": "db-mcp",
+  "version": "1.0.0",
+  "description": "資料庫 AI 助手 — 讓 Claude Code 直接連上 MSSQL，用自然語言 QA、查資料、寫 SQL / SP / View / Function / Trigger。",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "dotenv": "^16.4.0",
+    "mssql": "^11.0.0",
+    "zod": "^3.24.0"
+  }
+}
